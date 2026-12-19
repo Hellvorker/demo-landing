@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Демо — Разработка и копирование сайтов</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #0f172a; color: #f8fafc; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 48px 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 24px 0; }
+    .card { background: #1e293b; padding: 20px; border-radius: 12px; }
+    form { display: grid; gap: 12px; background: #1e293b; padding: 20px; border-radius: 12px; }
+    input, textarea, button { padding: 12px; border-radius: 8px; border: 0; font-size: 15px; }
+    button { background: #2563eb; color: #fff; font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Разработка, копирование и перенос сайтов</h1>
+    <p>Адаптив под ПК и телефон, настройка форм заявок, поэтапная сдача.</p>
+    <div class="grid">
+      <div class="card"><b>Этап 1</b><br>Перенос структуры и базовая верстка.</div>
+      <div class="card"><b>Этап 2</b><br>Адаптив под экраны и правки.</div>
+      <div class="card"><b>Этап 3</b><br>Формы, интеграции и запуск.</div>
+    </div>
+    <form onsubmit="event.preventDefault(); alert('Демо-заявка отправлена');">
+      <input type="text" placeholder="Имя или ссылка на сайт" required>
+      <textarea rows="3" placeholder="Задача и сроки"></textarea>
+      <button type="submit">Оставить заявку</button>
+    </form>
+  </div>
+</body>
+</html>
